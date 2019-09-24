@@ -2,11 +2,12 @@
 Secondary keyboard for PC on mobile phone.
 
 ## Epics 1. Basic Connection between PC and Phone
-### Feature 1.1. Phone send request to PC and wait for connect acception from PC
+### Feature 1.1. Send and Received request between PC and phone for accept connection by Bluetooth
 #### Backlog 1.1.1. As a user, I can send request from my phone to my PC for connect to my phone.
-### Feature 1.2. PC recieved request from Phone and accept connection from Phone
-#### Backlog 1.2.1. As a user, I can recieved request from my phone at my PC.
-#### Backlog 1.2.2. As a user, I can start to connect my PC to my phone.
+#### Backlog 1.1.2. As a user, I can received request from my phone at my PC.
+#### Backlog 1.1.3. As a user, I can start to connect my PC to my phone.
+### Feature 1.2. Send single keyboard's button input from phone to PC
+#### Backlog 1.2.1. As a user, I can use a single button in application as a single button on keyboard.
 
 ## Epics 2. Multiple Macros Support
 ### Feature 2.1. Create and Delete Button
