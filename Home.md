@@ -24,8 +24,13 @@ Secondary keyboard for PC on mobile phone.
 ### Feature 3.2. Area Selecting
 #### Backlog 3.2.1. As a user, I can select an area to place a new button.
 
-
-
+## Epics 4. Multiple Set of Buttons
+### Feature 4.1. Create New Set
+#### Backlog 4.1.1. As a user, I can create a new set of buttons in application.
+### Feature 4.2. Load Set
+#### Backlog 4.2.1. As a user, I can change the current set to another set in application.
+#### Backlog 4.2.2. As a user, I can load set by select one of all sets to use in application.
+#### Backlog 4.2.3. As a user, I still can use buttons from the load set in application.
 
 ## Members
 | Student ID | Name |
