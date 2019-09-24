@@ -1,7 +1,8 @@
 # Pheyboard
 Secondary keyboard for PC on mobile phone.
 
-## Epics 1. Single Macro Support
+# Epics, Features, Backlogs
+## Epic 1. Single Macro Support
 ### Feature 1.1. Send and Received request between PC and phone for accept connection by Bluetooth
 #### Backlog 1.1.1. As a user, I can send request from my phone to my PC for connect to my phone.
 #### Backlog 1.1.2. As a user, I can received request from my phone at my PC.
@@ -9,7 +10,7 @@ Secondary keyboard for PC on mobile phone.
 ### Feature 1.2. Send single keyboard's button input from phone to PC
 #### Backlog 1.2.1. As a user, I can use a single button in application as a single button on keyboard.
 
-## Epics 2. Button Properties Setting 
+## Epic 2. Button Properties Setting 
 ### Feature 2.1. Multicle Macros Support
 #### Backlog 2.1.1. As a user, I can set multiple keyboard's button input in a single button in application.
 #### Backlog 2.1.2. As a user, I can use a single button in application as a single button on keyboard.
@@ -17,14 +18,14 @@ Secondary keyboard for PC on mobile phone.
 #### Backlog 2.2.1. As a user, I can set a button's name in application.
 #### Backlog 2.2.2. As a user, I can set a button's color in application.
 
-## Epics 3. Multiple Buttons in One Set
+## Epic 3. Multiple Buttons in One Set
 ### Feature 3.1. Create and Delete button
 #### Backlog 3.1.1. As a user, I can create a new button in application.
 #### Backlog 3.1.2. As a user, I can delete a button in application.
 ### Feature 3.2. Area Selecting
 #### Backlog 3.2.1. As a user, I can select an area to place a new button.
 
-## Epics 4. Multiple Set of Buttons
+## Epic 4. Multiple Set of Buttons
 ### Feature 4.1. Create New Set
 #### Backlog 4.1.1. As a user, I can create a new set of buttons in application.
 ### Feature 4.2. Load Set
