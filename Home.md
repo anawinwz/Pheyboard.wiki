@@ -1,7 +1,7 @@
 # Pheyboard
 Secondary keyboard for PC on mobile phone.
 
-## Epics 1. Basic Connection between PC and Phone
+## Epics 1. Single Macro Support
 ### Feature 1.1. Send and Received request between PC and phone for accept connection by Bluetooth
 #### Backlog 1.1.1. As a user, I can send request from my phone to my PC for connect to my phone.
 #### Backlog 1.1.2. As a user, I can received request from my phone at my PC.
@@ -13,9 +13,11 @@ Secondary keyboard for PC on mobile phone.
 ### Feature 2.1. Create and Delete Button
 #### Backlog 2.1.1. As a user, I can create or delete a button in application.
 ### Feature 2.2. Setting Button Properties
-#### Backlog 2.2.1. As a user, I can set multiple macros on a button in application.
+#### Backlog 2.2.1. As a user, I can set multiple keyboard's button input in a single button in application.
 #### Backlog 2.2.2. As a user, I can set a button's name in application.
 #### Backlog 2.2.3. As a user, I can set a button's color in application.
+
+
 
 
 
