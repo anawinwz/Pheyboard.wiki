@@ -9,14 +9,20 @@ Secondary keyboard for PC on mobile phone.
 ### Feature 1.2. Send single keyboard's button input from phone to PC
 #### Backlog 1.2.1. As a user, I can use a single button in application as a single button on keyboard.
 
-## Epics 2. Multiple Macros Support
-### Feature 2.1. Create and Delete Button
-#### Backlog 2.1.1. As a user, I can create or delete a button in application.
-### Feature 2.2. Setting Button Properties
-#### Backlog 2.2.1. As a user, I can set multiple keyboard's button input in a single button in application.
-#### Backlog 2.2.2. As a user, I can set a button's name in application.
-#### Backlog 2.2.3. As a user, I can set a button's color in application.
+## Epics 2. Button Properties Setting 
+### Feature 2.1. Multicle Macros Support
+#### Backlog 2.1.1. As a user, I can set multiple keyboard's button input in a single button in application.
+#### Backlog 2.1.2. As a user, I can use a single button in application as a single button on keyboard.
+### Feature 2.2. Button Name and Color Setting
+#### Backlog 2.2.1. As a user, I can set a button's name in application.
+#### Backlog 2.2.2. As a user, I can set a button's color in application.
 
+## Epics 3. Multiple Buttons in One Set
+### Feature 3.1. Create and Delete button
+#### Backlog 3.1.1. As a user, I can create a new button in application.
+#### Backlog 3.1.2. As a user, I can delete a button in application.
+### Feature 3.2. Area Selecting
+#### Backlog 3.2.1. As a user, I can select an area to place a new button.
 
 
 
