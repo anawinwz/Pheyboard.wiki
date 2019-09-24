@@ -5,9 +5,9 @@ Secondary keyboard for PC on mobile phone.
 
 ## Epics, Features, Backlogs
 ### Epic 1. Single Macro Support
-#### Feature 1.1. Send and Received request between PC and phone for accept connection by Bluetooth
-##### Backlog 1.1.1. As a user, I can send request from my phone to my PC for connect to my phone.
-##### Backlog 1.1.2. As a user, I can received request from my phone at my PC.
+#### Feature 1.1. Send and receive requests between PC and phone successfully via Bluetooth
+##### Backlog 1.1.1. As a user, I can send requests from my phone to my PC.
+##### Backlog 1.1.2. As a user, I can receive requests sent from my phone at my PC.
 ##### Backlog 1.1.3. As a user, I can start to connect my PC to my phone.
 #### Feature 1.2. Send single keyboard's button input from phone to PC
 ##### Backlog 1.2.1. As a user, I can use a single button in application as a single button on keyboard.
