@@ -1,6 +1,6 @@
 # Product
 ## UI Flows
-
+![](https://i.imgur.com/JKPYUy7.png)
 # Process
 ## User Story
 As a user, I want more keys or buttons to help my job get more comfortable.
